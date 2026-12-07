@@ -7,9 +7,9 @@
   "private": true,
   "scripts": {
     "lint": "eslint --ext .js,.ts,.vue ./",
-    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "typecheck": "quasar prepare && vue-tsc --noEmit -p tsconfig.json",
     "format": "prettier --write \"**/*.{js,vue,scss,html,md,json}\" --ignore-path .gitignore",
-    "test": "vitest run",
+    "test": "quasar prepare && vitest run",
     "test:watch": "vitest",
     "dev": "quasar dev",
     "build": "quasar build"
